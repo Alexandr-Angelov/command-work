@@ -1,4 +1,10 @@
 // БАЗА ДАНИХ РЕАЛЬНИХ ІГОР (до 2025 року) з реальними фото
+const btn = document.querySelector('.random-btn');
+
+btn.addEventListener('click', () => {
+    gtag('event', 'button_clicked');
+    console.log("Дані відправлено!");
+});
 const games = [
     { id: 1, title: "Counter-Strike 2", year: 2023, genre: "Шутер", platform: "PC", rating: 9.2, icon: "🔫", image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/capsule_616x353.jpg?t=1749053861", description: "Повне переосмислення культового шутера на рушії Source 2. Покращена фізика гранат, сітка диму, яка реагує на постріли, та абсолютно новий рейтинговий режим.", funFact: "CS2 підтримує до 128 тік на серверах, а найкращий гравець 2024 року заробив понад $1.2 млн призових!" },
     { id: 2, title: "Dota 2", year: 2013, genre: "MOBA", platform: "PC", rating: 9.0, icon: "🗡️", image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1769535998", description: "Агенти Габена, розбиті миші, клавіатури та монітори, не знаємо чому така висока оцінка, але гра не для всіх.", funFact: "The International 2024 мав призовий фонд $40 млн. Один матч може тривати від 15 хвилин до 3 годин!" },
